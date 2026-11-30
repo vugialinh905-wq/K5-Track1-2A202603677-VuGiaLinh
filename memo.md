@@ -19,18 +19,26 @@
 
 ## §2 JTBD và bốn lực
 
-**JTBD chính:** Khi ______, tôi muốn ______, để ______.
+**Nhóm người dùng:** sinh viên bận học, muốn luyện tiếng Anh trong lúc rảnh ngắn (giả định, dựa trên trải nghiệm cá nhân).
 
-**Trước đây người dùng làm việc này bằng cách:** 
+**JTBD chính:** Khi chỉ rảnh khoảng 10 phút giữa các buổi học, tôi muốn luyện tiếng Anh bằng bài ngắn, được nhắc và được sửa phát âm, ngữ pháp ngay, để không bỏ cuộc và tiến bộ dần.
+
+**Trước đây người dùng làm việc này bằng cách** (trải nghiệm cá nhân):
+
+- Học sách giáo trình hoặc sổ từ vựng.
+- Xem video dạy tiếng Anh trên YouTube, TikTok.
+- Không làm gì, hẹn "mai học".
+
+Chỗ phiền nhất: những lúc cần kiểm phát âm hay ngữ pháp thì không có người có chuyên môn để nhờ mọi lúc mọi nơi.
 
 | Lực | Câu hỏi | Trả lời | Link / giả định |
 | --- | --- | --- | --- |
-| Đẩy | Cách cũ có điều gì phiền? |  |  |
-| Kéo | Sản phẩm này hút người dùng ở điểm nào? |  |  |
-| Thói quen | Điều gì giữ người dùng ở cách cũ? |  |  |
-| Nỗi lo | Người dùng lo gì khi đổi sang sản phẩm này? |  |  |
+| Đẩy | Cách cũ có điều gì phiền? | Không có người có chuyên môn để kiểm phát âm, ngữ pháp mọi lúc mọi nơi; tự học thì dễ hẹn "mai học" | Trải nghiệm cá nhân |
+| Kéo | Sản phẩm này hút người dùng ở điểm nào? | Bài ngắn kèm streak (chuỗi ngày học liên tiếp) giữ nhịp học mỗi ngày: năm 2022 công ty cho biết hơn 6 triệu người có streak từ 7 ngày. Luyện nói được tăng thêm: tỷ lệ bài trả lời được bằng giọng nói đã gấp đôi từ đầu 2026, và Video Call đang được mở cho mọi thuê bao Super | [Blog Duolingo về streak, 31/01/2022](https://blog.duolingo.com/how-duolingo-streak-builds-habit/), [thư Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm) |
+| Thói quen | Điều gì giữ người dùng ở cách cũ? | Video ngắn miễn phí, lướt tiện tay; sách vở đã quen; trì hoãn không tốn công | Giả định |
+| Nỗi lo | Người dùng lo gì khi đổi sang sản phẩm này? | (1) Chấm phát âm không đáng tin: một số người dùng phàn nàn đọc đúng vẫn bị báo sai. (2) Học lâu mà không dùng được ngoài đời. (3) Bị thông báo thúc ép đến mức ngại mở app | (1) [Review Trustpilot, 08–09/2026](https://uk.trustpilot.com/review/duolingo.com?search=pronunciation); (2) [Review Trustpilot, 11/2026](https://uk.trustpilot.com/review/duolingo.com?search=pronunciation); (3) [The Mycenaean, 26/03/2026](https://www.themycenaean.org/2026/03/duolingo-the-worst-language-app-out-there/). Đây là ý kiến cá nhân, Trustpilot không kiểm chứng nội dung |
 
-**Lực mạnh nhất:** ______, vì ______.
+**Lực mạnh nhất:** lực **kéo**, vì bài ngắn và streak giải đúng chỗ cả ba cách cũ đều hụt: không có gì nhắc người học quay lại, nên dễ hẹn "mai học". Với sinh viên bận học, đây là điều quyết định họ có học đều hay không (giả định: [số liệu streak](https://blog.duolingo.com/how-duolingo-streak-builds-habit/) là của người dùng nói chung, không riêng sinh viên). Ở phần sửa phát âm, ngữ pháp thì lực kéo yếu hơn: Explain My Answer đã miễn phí, nhưng danh sách khóa được công bố [chưa có tiếng Anh (01/01/2026)](https://blog.duolingo.com/explain-my-answer-now-free/).
 
 ## §3 Wrapper hay moat
 
@@ -89,3 +97,6 @@ Chỉ làm với các lớp bền.
 | §1: chọn 3 trong 5 nước đi | Tôi |  |
 | Gắn trích nguồn vào phần đầu và §1 | AI (Claude Code) | AI đối chiếu với các trang đã mở. Tôi kiểm lại: _(bạn điền)_ |
 | §1: viết cột "Vì sao đây là nước đi lớn" và lý do chọn sản phẩm | AI (Claude Code) viết | Tôi kiểm lại: _(bạn điền)_ |
+| §2: câu JTBD và cách cũ | AI đề xuất phương án; tôi chọn, nêu cách cũ đã dùng và chỗ phiền nhất, duyệt câu JTBD chỉnh lại | Đối chiếu với trải nghiệm của tôi |
+| §2: tìm review, nguồn và soạn bảng bốn lực | AI (Claude Code); tôi duyệt | AI đã mở các trang nguồn để đối chiếu; bỏ ý Explain My Answer như lực kéo vì danh sách khóa chưa có tiếng Anh. Tôi kiểm lại: _(bạn điền)_ |
+| §2: chọn lực mạnh nhất | Tôi chọn lực kéo; AI viết câu lý do | Tôi kiểm lại: _(bạn điền)_ |
