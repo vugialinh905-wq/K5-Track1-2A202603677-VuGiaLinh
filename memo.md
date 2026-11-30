@@ -46,40 +46,59 @@ Chỗ phiền nhất: những lúc cần kiểm phát âm hay ngữ pháp thì k
 
 | Lớp | Câu hỏi để kiểm | Có? | Bằng chứng |
 | --- | --- | --- | --- |
-| Model nền | Dùng model của ai? Tự làm hay đi thuê? |  |  |
-| Giao diện và prompt | Lớp bọc trực tiếp quanh model |  |  |
-| Quy trình | Có gắn với cách khách làm việc, nhiều bước, nhiều người không? |  |  |
-| Tích hợp vào việc hằng ngày | Có nằm trong công cụ khách dùng mỗi ngày không? |  |  |
-| Dữ liệu riêng của khách | Có dữ liệu chỉ khách này có, bên khác khó lấy không? |  |  |
-| Cách đánh giá chất lượng | Ai định nghĩa thế nào là "tốt"? Có người trong ngành chấm không? |  |  |
-| Kênh và lòng tin | Khách đến từ đâu? Vì sao khách tin? |  |  |
-| Phụ thuộc model | Đổi sang model hãng khác có dễ không? |  |  |
+| Model nền | Dùng model của ai? Tự làm hay đi thuê? | Thuê model tạo sinh, tự làm model cá nhân hóa | Max ra mắt trên GPT-4 ([thông cáo 14/03/2023](https://investors.duolingo.com/news-releases/news-release-details/duolingo-max-shows-future-ai-education)). Nay đa số tương tác chạy được trên model trọng số mở ([họp nhà đầu tư 03/11/2026](https://www.fool.com/earnings/call-transcripts/2026/11/04/duolingo-duol-q3-2026-earnings-call-transcript/)). Model riêng Birdbrain chọn độ khó ([blog 07/10/2020](https://blog.duolingo.com/learning-how-to-help-you-learn-introducing-birdbrain/)) |
+| Giao diện và prompt | Lớp bọc trực tiếp quanh model | Có | Roleplay: chuyên gia viết tình huống, lời mở đầu và hướng hội thoại cho AI ([TechCrunch 14/03/2023](https://techcrunch.com/2023/03/14/duolingo-launches-new-subscription-tier-with-access-to-ai-tutor-powered-by-gpt-4/)) |
+| Quy trình | Có gắn với cách khách làm việc, nhiều bước, nhiều người không? | Có, chủ yếu cho một người | Lộ trình nhiều chặng thiết kế theo chuẩn CEFR ([blog 14/09/2022](https://blog.duolingo.com/how-duolingo-experts-work-with-ai/)); streak giữ nhịp học mỗi ngày ([blog 31/01/2022](https://blog.duolingo.com/how-duolingo-streak-builds-habit/)) |
+| Tích hợp vào việc hằng ngày | Có nằm trong công cụ khách dùng mỗi ngày không? | Có một phần | Widget màn hình chính và thông báo đẩy; công ty cho biết một nửa người cài widget có streak từ 6 tháng ([blog 29/08/2023](https://blog.duolingo.com/widget-feature/)). Chưa tìm thấy bằng chứng nối với lịch hay email |
+| Dữ liệu riêng của khách | Có dữ liệu chỉ khách này có, bên khác khó lấy không? | Có | Birdbrain học từ các bài người học đã làm ([blog 07/10/2020](https://blog.duolingo.com/learning-how-to-help-you-learn-introducing-birdbrain/)); lãnh đạo coi dữ liệu học của lượng người dùng lớn là lợi thế ([họp 03/11/2026](https://www.fool.com/earnings/call-transcripts/2026/11/04/duolingo-duol-q3-2026-earnings-call-transcript/)) |
+| Cách đánh giá chất lượng | Ai định nghĩa thế nào là "tốt"? Có người trong ngành chấm không? | Có, nhưng có điểm trừ | Chuyên gia thiết kế chương trình ([blog 14/09/2022](https://blog.duolingo.com/how-duolingo-experts-work-with-ai/)); công ty dẫn nghiên cứu cho thấy học tiếng Pháp, Tây Ban Nha trên Duolingo có kết quả tương đương bậc đại học Mỹ ([blog 13/06/2022](https://blog.duolingo.com/duolingo-technology-innovations/)). Điểm trừ: năm 2025 công ty chấp nhận chất lượng giảm đôi chút để đi nhanh ([The Register 29/04/2025](https://www.theregister.com/software/2025/04/29/duolingo-ditches-more-contractors-in-ai-first-refocus/646340)) |
+| Kênh và lòng tin | Khách đến từ đâu? Vì sao khách tin? | Có | Truyền miệng là động lực tăng trưởng chính ([thư Q4/2025](https://www.sec.gov/Archives/edgar/data/1562088/000162828026012246/q4fy25duolingo12-31x25shar.htm)); hợp tác với game Brawl Stars, Eggy Party ([thư Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm)) |
+| Phụ thuộc model | Đổi sang model hãng khác có dễ không? | Đổi khá dễ | Với đa số người dùng, model mở tốt gần bằng model hàng đầu, vài trường hợp vẫn cần model hàng đầu; chi phí Video Call giảm từ khoảng 0,30 USD xuống dưới 0,01 USD mỗi cuộc ([họp 03/11/2026](https://www.fool.com/earnings/call-transcripts/2026/11/04/duolingo-duol-q3-2026-earnings-call-transcript/)) |
 
-**Lớp giúp người dùng làm JTBD tốt hơn:** 
+**Lớp giúp người dùng làm JTBD tốt hơn:** dữ liệu riêng (bài đúng trình độ) và giao diện luyện nói (đánh giá của tôi).
 
-**Lớp tạo ra lực giữ mạnh nhất:** 
+**Lớp tạo ra lực giữ mạnh nhất:** quy trình có streak, đi cùng widget và thông báo (đánh giá của tôi, khớp với lực kéo ở §2).
 
 ### Bậc 2 · Thử "model ngày mai"
 
-Nếu model nền ngày mai tự làm được tính năng chính, lớp này còn giúp khách tốt hơn ở điểm nào?
+Nếu model nền ngày mai tự làm được tính năng chính (luyện hội thoại, sửa lỗi), lớp này còn giúp khách tốt hơn ở điểm nào?
 
 | Lớp | Nhãn (bù model yếu / bền) | Vì sao |
 | --- | --- | --- |
-|  |  |  |
+| Model nền | Bù model yếu | Đây là phần đi thuê; model mạnh hơn thì ai cũng thuê được (Birdbrain tính vào lớp dữ liệu) |
+| Giao diện và prompt | Bù model yếu | Tình huống viết sẵn giúp AI đi đúng hướng; model giỏi hơn sẽ tự dẫn hội thoại theo trình độ người học |
+| Quy trình | Bền | Ô chat trả lời khi được hỏi; lộ trình và streak cho người học biết hôm nay làm gì và có lý do quay lại |
+| Tích hợp vào việc hằng ngày | Bền, nhưng yếu | Nhắc đúng lúc là việc nằm ngoài model, song một số người thấy phiền (xem nỗi lo ở §2) |
+| Dữ liệu riêng của khách | Bền | Model mạnh đến đâu cũng không tự có lịch sử lỗi sai và tiến độ của từng người học |
+| Cách đánh giá chất lượng | Bền | Cần người quyết định dạy gì trước, thế nào là đạt trình độ, rồi kiểm bằng dữ liệu học; riêng việc tự viết bài tập thì model làm thay được |
+| Kênh và lòng tin | Bền | Thương hiệu và truyền miệng không đến từ việc model giỏi |
+| Phụ thuộc model | Bù model yếu (không tạo khác biệt) | Đổi model giúp giảm chi phí, nhưng đối thủ cũng đổi được |
+
+Tổng: 5 lớp bền, 3 lớp bù model yếu.
 
 ### Bậc 3 · Thử "chép trong 6 tháng"
 
-Chỉ làm với các lớp bền.
+Chỉ làm với các lớp bền. Cột "cần gì" và "chép trong 6 tháng" là đánh giá của tôi (giả định).
 
-| Lớp bền | Muốn chép thì cần gì | Nước đi thật của hãng model (link) | Ghép khớp với lớp nào |
-| --- | --- | --- | --- |
-|  |  |  |  |
+| Lớp bền | Muốn chép thì cần gì | Nước đi thật của hãng model (link) | Ghép khớp với lớp nào | Chép trong 6 tháng? |
+| --- | --- | --- | --- | --- |
+| Quy trình | Người thiết kế chương trình, nhiều lần thử nghiệm, thời gian để người học thành thói quen | 08/2025 Google ra Guided Learning, gia sư dẫn từng bước kèm câu đố ([TechCrunch 06/08/2025](https://techcrunch.com/2025/08/06/google-takes-on-chatgpts-study-mode-with-new-guided-learning-tool-in-gemini/)); Google Translate thêm luyện ngoại ngữ có theo dõi tiến độ hằng ngày ([TechCrunch 26/08/2025](https://techcrunch.com/2025/08/26/google-translate-takes-on-duolingo-with-new-language-learning-tools/)) | Dữ liệu, đánh giá chất lượng | Chép được khung, khó chép thói quen |
+| Tích hợp vào việc hằng ngày | Chủ yếu là công sức kỹ thuật | 01/2025 ChatGPT cho người dùng trả phí đặt việc nhắc lặp lại, báo bằng thông báo đẩy ([TechCrunch 14/01/2025](https://techcrunch.com/2025/01/14/chatgpt-now-lets-you-schedule-reminders-and-recurring-tasks)) | Streak | Chép được |
+| Dữ liệu riêng của khách | Rất nhiều người học, nhiều bài làm, nhiều năm tích lũy | Công cụ luyện của Google Translate đã điều chỉnh theo trình độ và mục tiêu ([TechCrunch 26/08/2025](https://techcrunch.com/2025/08/26/google-translate-takes-on-duolingo-with-new-language-learning-tools/)) | Birdbrain chọn bài cho lộ trình | Khó chép lịch sử đã tích lũy |
+| Cách đánh giá chất lượng | Chuyên gia dạy ngôn ngữ, chuẩn trình độ, dữ liệu để kiểm | 04/2025 Google thử nghiệm Little Language Lessons trên Gemini ([blog Google 29/04/2025](https://blog.google/outreach-initiatives/education/little-language-lessons/)) | Quy trình, dữ liệu | Khó, mất thời gian |
+| Kênh và lòng tin | Nhiều năm xây thương hiệu, người dùng giới thiệu nhau | 08/2025 Google tặng sinh viên ở Mỹ, Nhật, Indonesia, Hàn, Brazil một năm gói AI Pro ([TechCrunch 06/08/2025](https://techcrunch.com/2025/08/06/google-takes-on-chatgpts-study-mode-with-new-guided-learning-tool-in-gemini/)) | Streak, truyền miệng | Khó chép thương hiệu, nhưng hãng model đã có sẵn kênh lớn |
+
+**Chỗ ghép khớp** (lập luận của tôi, giả định): dữ liệu học → Birdbrain chọn bài đúng sức → lộ trình bài ngắn → streak → widget và thông báo kéo người học quay lại → thêm dữ liệu. Chép riêng widget hay bài hội thoại thì dễ; chép cả vòng này thì khó vì cần người dùng quay lại trong thời gian dài.
+
+Đối chiếu: dù hãng model đã bước vào, quý 3/2026 người dùng hằng ngày của Duolingo vẫn tăng 29% ([thư Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm)). Con số này không chứng minh vòng ghép trên là nguyên nhân (giả định).
 
 ### Bậc 4 · Kết luận
 
-**Độ dày:** _(mỏng / vừa / dày)_
+**Độ dày:** Dày
 
-> Lớp bọc của [sản phẩm] [mỏng / vừa / dày], vì [lý do]. Kết luận này sai nếu [điều gì xảy ra].
+> Lớp bọc của Duolingo dày, vì luyện hội thoại và giải thích lỗi thì model làm được, nhưng dữ liệu học, lộ trình bài ngắn, streak, nhắc học và thương hiệu ghép thành một vòng giữ người học quay lại. Kết luận này sai nếu trong 12 tháng tới một trợ lý của hãng model đưa ra lộ trình học ngoại ngữ có chuỗi ngày và nhắc học, đồng thời mức tăng người dùng hằng ngày của Duolingo xuống dưới 10% so cùng kỳ trong hai quý liên tiếp.
+
+Lưu ý: riêng phần luyện hội thoại bằng AI thì mỏng, vì nó không còn giữ được một tầng giá riêng (xem nước đi 11/2026 ở §1; giả định về nguyên nhân). Kết luận "dày" nói về khả năng sản phẩm còn đứng được, chưa chứng minh người học giỏi tiếng Anh hơn. Ngưỡng 10% là mức tôi đặt ra, so với 29% của quý 3/2026.
 
 ## §4 Dự đoán (6–12 tháng tới)
 
@@ -100,3 +119,6 @@ Chỉ làm với các lớp bền.
 | §2: câu JTBD và cách cũ | AI đề xuất phương án; tôi chọn, nêu cách cũ đã dùng và chỗ phiền nhất, duyệt câu JTBD chỉnh lại | Đối chiếu với trải nghiệm của tôi |
 | §2: tìm review, nguồn và soạn bảng bốn lực | AI (Claude Code); tôi duyệt | AI đã mở các trang nguồn để đối chiếu; bỏ ý Explain My Answer như lực kéo vì danh sách khóa chưa có tiếng Anh. Tôi kiểm lại: _(bạn điền)_ |
 | §2: chọn lực mạnh nhất | Tôi chọn lực kéo; AI viết câu lý do | Tôi kiểm lại: _(bạn điền)_ |
+| §3: tìm bằng chứng cho 8 lớp và nước đi của hãng model | AI (Claude Code) | AI đã mở các trang nguồn để đối chiếu. Tôi kiểm lại: _(bạn điền)_ |
+| §3: đề xuất nhãn bền hay bù model yếu, đánh giá khả năng chép, chỗ ghép khớp | AI đề xuất, tôi duyệt | Tôi kiểm lại: _(bạn điền)_ |
+| §3: kết luận độ dày và câu "sai nếu" | AI đề xuất câu và ngưỡng 10%; tôi chọn "Dày" | Tôi kiểm lại: _(bạn điền)_ |
