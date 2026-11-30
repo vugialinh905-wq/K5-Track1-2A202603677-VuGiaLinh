@@ -34,11 +34,11 @@ Chỗ phiền nhất: những lúc cần kiểm phát âm hay ngữ pháp thì k
 | Lực | Câu hỏi | Trả lời | Link / giả định |
 | --- | --- | --- | --- |
 | Đẩy | Cách cũ có điều gì phiền? | Không có người có chuyên môn để kiểm phát âm, ngữ pháp mọi lúc mọi nơi; tự học thì dễ hẹn "mai học" | Trải nghiệm cá nhân |
-| Kéo | Sản phẩm này hút người dùng ở điểm nào? | Bài ngắn kèm streak (chuỗi ngày học liên tiếp) giữ nhịp học mỗi ngày: năm 2022 công ty cho biết hơn 6 triệu người có streak từ 7 ngày. Luyện nói được tăng thêm: tỷ lệ bài trả lời được bằng giọng nói đã gấp đôi từ đầu 2026, và Video Call đang được mở cho mọi thuê bao Super | [Blog Duolingo về streak, 31/01/2022](https://blog.duolingo.com/how-duolingo-streak-builds-habit/), [thư Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm) |
+| Kéo | Sản phẩm này hút người dùng ở điểm nào? | Bài ngắn kèm streak (chuỗi ngày học liên tiếp) giữ nhịp học mỗi ngày: năm 2022 công ty cho biết hơn 6 triệu người có streak từ 7 ngày. Luyện nói được tăng thêm: tỷ lệ bài trả lời được bằng giọng nói đã gấp đôi từ đầu 2026, và Video Call đang được mở cho mọi thuê bao Super. Khóa tiếng Anh có giải thích câu trả lời (Explain My Answer) và góp ý phát âm | [Blog Duolingo về streak, 31/01/2022](https://blog.duolingo.com/how-duolingo-streak-builds-habit/), [thư Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm); hai dạng phản hồi ở khóa tiếng Anh: tôi thấy khi dùng thử app |
 | Thói quen | Điều gì giữ người dùng ở cách cũ? | Video ngắn miễn phí, lướt tiện tay; sách vở đã quen; trì hoãn không tốn công | Giả định |
 | Nỗi lo | Người dùng lo gì khi đổi sang sản phẩm này? | (1) Chấm phát âm không đáng tin: một số người dùng phàn nàn đọc đúng vẫn bị báo sai. (2) Học lâu mà không dùng được ngoài đời. (3) Bị thông báo thúc ép đến mức ngại mở app | (1) [Review Trustpilot, 08–09/2026](https://uk.trustpilot.com/review/duolingo.com?search=pronunciation); (2) [Review Trustpilot, 11/2026](https://uk.trustpilot.com/review/duolingo.com?search=pronunciation); (3) [The Mycenaean, 26/03/2026](https://www.themycenaean.org/2026/03/duolingo-the-worst-language-app-out-there/). Đây là ý kiến cá nhân, Trustpilot không kiểm chứng nội dung |
 
-**Lực mạnh nhất:** lực **kéo**, vì bài ngắn và streak giải đúng chỗ cả ba cách cũ đều hụt: không có gì nhắc người học quay lại, nên dễ hẹn "mai học". Với sinh viên bận học, đây là điều quyết định họ có học đều hay không (giả định: [số liệu streak](https://blog.duolingo.com/how-duolingo-streak-builds-habit/) là của người dùng nói chung, không riêng sinh viên). Ở phần sửa phát âm, ngữ pháp thì lực kéo yếu hơn: Explain My Answer đã miễn phí, nhưng danh sách khóa được công bố [chưa có tiếng Anh (01/01/2026)](https://blog.duolingo.com/explain-my-answer-now-free/).
+**Lực mạnh nhất:** lực **kéo**, vì bài ngắn và streak giải đúng chỗ cả ba cách cũ đều hụt: không có gì nhắc người học quay lại, nên dễ hẹn "mai học". Với sinh viên bận học, đây là điều quyết định họ có học đều hay không (giả định: [số liệu streak](https://blog.duolingo.com/how-duolingo-streak-builds-habit/) là của người dùng nói chung, không riêng sinh viên). Về sửa phát âm, ngữ pháp, khi dùng thử khóa tiếng Anh tôi thấy cả Explain My Answer và góp ý phát âm, dù [danh sách khóa trong blog 01/01/2026](https://blog.duolingo.com/explain-my-answer-now-free/) chưa nêu tiếng Anh. Tôi vẫn xếp phần này sau streak, vì một số người dùng phàn nàn chấm phát âm chưa đáng tin (xem nỗi lo).
 
 ## §3 Wrapper hay moat
 
@@ -47,7 +47,7 @@ Chỗ phiền nhất: những lúc cần kiểm phát âm hay ngữ pháp thì k
 | Lớp | Câu hỏi để kiểm | Có? | Bằng chứng |
 | --- | --- | --- | --- |
 | Model nền | Dùng model của ai? Tự làm hay đi thuê? | Thuê model tạo sinh, tự làm model cá nhân hóa | Max ra mắt trên GPT-4 ([thông cáo 14/03/2023](https://investors.duolingo.com/news-releases/news-release-details/duolingo-max-shows-future-ai-education)). Nay đa số tương tác chạy được trên model trọng số mở ([họp nhà đầu tư 03/11/2026](https://www.fool.com/earnings/call-transcripts/2026/11/04/duolingo-duol-q3-2026-earnings-call-transcript/)). Model riêng Birdbrain chọn độ khó ([blog 07/10/2020](https://blog.duolingo.com/learning-how-to-help-you-learn-introducing-birdbrain/)) |
-| Giao diện và prompt | Lớp bọc trực tiếp quanh model | Có | Roleplay: chuyên gia viết tình huống, lời mở đầu và hướng hội thoại cho AI ([TechCrunch 14/03/2023](https://techcrunch.com/2023/03/14/duolingo-launches-new-subscription-tier-with-access-to-ai-tutor-powered-by-gpt-4/)) |
+| Giao diện và prompt | Lớp bọc trực tiếp quanh model | Có | Roleplay: chuyên gia viết tình huống, lời mở đầu và hướng hội thoại cho AI ([TechCrunch 14/03/2023](https://techcrunch.com/2023/03/14/duolingo-launches-new-subscription-tier-with-access-to-ai-tutor-powered-by-gpt-4/)). Dùng thử khóa tiếng Anh: tôi thấy Explain My Answer và góp ý phát âm |
 | Quy trình | Có gắn với cách khách làm việc, nhiều bước, nhiều người không? | Có, chủ yếu cho một người | Lộ trình nhiều chặng thiết kế theo chuẩn CEFR ([blog 14/09/2022](https://blog.duolingo.com/how-duolingo-experts-work-with-ai/)); streak giữ nhịp học mỗi ngày ([blog 31/01/2022](https://blog.duolingo.com/how-duolingo-streak-builds-habit/)) |
 | Tích hợp vào việc hằng ngày | Có nằm trong công cụ khách dùng mỗi ngày không? | Có một phần | Widget màn hình chính và thông báo đẩy; công ty cho biết một nửa người cài widget có streak từ 6 tháng ([blog 29/08/2023](https://blog.duolingo.com/widget-feature/)). Chưa tìm thấy bằng chứng nối với lịch hay email |
 | Dữ liệu riêng của khách | Có dữ liệu chỉ khách này có, bên khác khó lấy không? | Có | Birdbrain học từ các bài người học đã làm ([blog 07/10/2020](https://blog.duolingo.com/learning-how-to-help-you-learn-introducing-birdbrain/)); lãnh đạo coi dữ liệu học của lượng người dùng lớn là lợi thế ([họp 03/11/2026](https://www.fool.com/earnings/call-transcripts/2026/11/04/duolingo-duol-q3-2026-earnings-call-transcript/)) |
@@ -102,28 +102,30 @@ Lưu ý: riêng phần luyện hội thoại bằng AI thì mỏng, vì nó khô
 
 ## §4 Dự đoán (6–12 tháng tới)
 
-- **Dự đoán:** trước 30/11/2027, Duolingo đưa phản hồi sửa lỗi bằng AI (Explain My Answer, hoặc góp ý phát âm sau bài nói) vào khóa học tiếng Anh.
-- **Dựa trên lớp nào ở §3:** đầu tư thêm vào các lớp bền là dữ liệu riêng, cách đánh giá chất lượng và quy trình.
+- **Dự đoán:** trước 30/11/2027, Duolingo không mở gói đăng ký mới đắt hơn Super mà điểm bán chính là hội thoại với AI; phần thu thêm sẽ đi qua các khoản gắn với thói quen học, như sự kiện sưu tập và mua trong app.
+- **Dựa trên lớp nào ở §3:** bớt dựa vào lớp giao diện và prompt (bù model yếu) để giữ giá, đầu tư tiếp vào quy trình (streak, gắn kết) và kênh.
 - **Lập luận (trỏ về một nước đi ở §1 hoặc một lực ở §2):**
-  - Nước đi 02/2026 ở §1 nhắm dạy tốt hơn và tăng luyện nói; công ty nói việc luyện nói đặc biệt quan trọng với người học tiếng Anh ([thư Q4/2025](https://www.sec.gov/Archives/edgar/data/1562088/000162828026012246/q4fy25duolingo12-31x25shar.htm)).
-  - Chi phí AI giảm mạnh nên tính năng AI dễ được mở rộng hơn ([họp 03/11/2026](https://www.fool.com/earnings/call-transcripts/2026/11/04/duolingo-duol-q3-2026-earnings-call-transcript/); phần "dễ mở rộng" sang tiếng Anh là giả định).
-  - Lực đẩy ở §2: người học không có ai kiểm phát âm, ngữ pháp mọi lúc. Danh sách khóa có Explain My Answer miễn phí trong [blog 01/01/2026](https://blog.duolingo.com/explain-my-answer-now-free/) chưa gồm tiếng Anh.
-- **Cách kiểm:** đến hạn, mở khóa tiếng Anh trên app hoặc tìm thông báo chính thức. Dự đoán sai nếu đến 30/11/2027 khóa tiếng Anh chưa có cả hai dạng phản hồi trên.
+  - Nước đi 11/2026 ở §1: công ty bỏ gói Max vì Video Call không giới hạn đã thuộc Super ([thư Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm)).
+  - Chi phí mỗi cuộc Video Call đã giảm mạnh nhờ model trọng số mở ([họp 03/11/2026](https://www.fool.com/earnings/call-transcripts/2026/11/04/duolingo-duol-q3-2026-earnings-call-transcript/)); đối thủ cũng dùng được model như vậy nên khó thu giá cao chỉ nhờ hội thoại AI (giả định).
+  - Lực kéo ở §2 là bài ngắn và streak. Công ty cho biết sẽ tiếp tục đều đặn các sự kiện sưu tập ([thư Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm)); phần này công ty đã nói trước, nên phần dự đoán chính là về gói giá.
+  - Rủi ro làm dự đoán sai: cùng thư đó nói công ty đang dần chú trọng doanh thu hơn.
+- **Cách kiểm:** đến 30/11/2027, xem bảng giá trên app và các thư cổ đông. Dự đoán sai nếu công ty mở một gói mới đắt hơn Super bán chủ yếu bằng hội thoại AI.
 
 ## §5 AI log
 
 | Việc | AI hay bạn? | Kiểm lại thế nào |
 | --- | --- | --- |
-| Soạn khung tiêu đề của memo.md và README từ đề bài, tạo repo và đẩy file | AI (Claude Code) |  |
-| Gợi ý sản phẩm để chọn | AI gợi ý, tôi chọn Duolingo |  |
-| §1: tìm nguồn, tóm tắt nước đi và bối cảnh | AI (Claude Code) | AI đã mở các link gốc để đối chiếu. Tôi kiểm lại: _(bạn điền)_ |
-| §1: chọn 3 trong 5 nước đi | Tôi |  |
-| Gắn trích nguồn vào phần đầu và §1 | AI (Claude Code) | AI đối chiếu với các trang đã mở. Tôi kiểm lại: _(bạn điền)_ |
-| §1: viết cột "Vì sao đây là nước đi lớn" và lý do chọn sản phẩm | AI (Claude Code) viết | Tôi kiểm lại: _(bạn điền)_ |
+| Soạn khung tiêu đề của memo.md và README từ đề bài, tạo repo và đẩy file | AI (Claude Code) | AI kiểm repo ở chế độ Public và tải được memo.md khi không đăng nhập |
+| Gợi ý sản phẩm để chọn | AI gợi ý, tôi chọn Duolingo | Tôi chọn theo tiêu chí sản phẩm gần gũi |
+| §1: tìm nguồn, tóm tắt nước đi và bối cảnh, gắn trích nguồn | AI (Claude Code) | AI mở link gốc đối chiếu. Một chỗ lệch: Motley Fool 27/02/2026 viết Video Call đã có ở Super, thư Q3/2026 viết đang mở dần; bài theo thư Q3/2026 |
+| §1: chọn 3 trong 5 nước đi | Tôi | Tôi tự chọn từ bảng 5 nước đi |
+| §1: viết cột "Vì sao đây là nước đi lớn" và lý do chọn sản phẩm | AI (Claude Code) viết theo yêu cầu của tôi | Ý suy luận về nguyên nhân được ghi "giả định" |
 | §2: câu JTBD và cách cũ | AI đề xuất phương án; tôi chọn, nêu cách cũ đã dùng và chỗ phiền nhất, duyệt câu JTBD chỉnh lại | Đối chiếu với trải nghiệm của tôi |
-| §2: tìm review, nguồn và soạn bảng bốn lực | AI (Claude Code); tôi duyệt | AI đã mở các trang nguồn để đối chiếu; bỏ ý Explain My Answer như lực kéo vì danh sách khóa chưa có tiếng Anh. Tôi kiểm lại: _(bạn điền)_ |
-| §2: chọn lực mạnh nhất | Tôi chọn lực kéo; AI viết câu lý do | Tôi kiểm lại: _(bạn điền)_ |
-| §3: tìm bằng chứng cho 8 lớp và nước đi của hãng model | AI (Claude Code) | AI đã mở các trang nguồn để đối chiếu. Tôi kiểm lại: _(bạn điền)_ |
-| §3: đề xuất nhãn bền hay bù model yếu, đánh giá khả năng chép, chỗ ghép khớp | AI đề xuất, tôi duyệt | Tôi kiểm lại: _(bạn điền)_ |
-| §3: kết luận độ dày và câu "sai nếu" | AI đề xuất câu và ngưỡng 10%; tôi chọn "Dày" | Tôi kiểm lại: _(bạn điền)_ |
-| §4: đề xuất dự đoán và lập luận | AI đề xuất hai phương án; tôi chọn phương án A | AI tìm trên web, chưa thấy thông báo đưa Explain My Answer vào khóa tiếng Anh. Tôi kiểm trên app: _(bạn điền)_ |
+| §2: tìm review, nguồn và soạn bảng bốn lực | AI (Claude Code); tôi duyệt | AI mở trang nguồn đối chiếu, thấy blog không nêu tiếng Anh trong danh sách khóa có Explain My Answer nên ban đầu coi đây là chỗ còn thiếu. Tôi thử app thấy khóa tiếng Anh có tính năng này và góp ý phát âm, nên đã sửa §2 |
+| §2: chọn lực mạnh nhất | Tôi chọn lực kéo; AI viết câu lý do | Tôi chọn sau khi xem bốn phương án kèm điểm yếu |
+| §3: tìm bằng chứng cho 8 lớp và nước đi của hãng model | AI (Claude Code) | AI mở trang nguồn đối chiếu |
+| §3: đề xuất nhãn bền hay bù model yếu, đánh giá khả năng chép, chỗ ghép khớp | AI đề xuất, tôi duyệt | Phần đánh giá được ghi rõ là đánh giá hoặc "giả định" |
+| §3: kết luận độ dày và câu "sai nếu" | AI đề xuất câu và ngưỡng 10%; tôi chọn "Dày" | Câu "sai nếu" có thời hạn và ngưỡng số để kiểm được |
+| §4: đề xuất dự đoán và lập luận | AI đề xuất hai phương án và viết lập luận; tôi chọn A, rồi đổi sang B sau khi kiểm | AI tìm trên web không thấy khóa tiếng Anh có phản hồi sửa lỗi bằng AI, nhưng tôi thử app thấy đã có cả hai dạng, nên bỏ dự đoán A |
+| Kiểm lại toàn bộ link trong bài trước khi nộp | AI (Claude Code) | Ngày 30/11/2026 mở lại 20 link, dò từ khóa chính (ngày, con số, tên tính năng): đều tìm thấy. Dò từ khóa không thay cho việc đọc toàn bộ trang |
+| Tự kiểm lại link và thử trên app | Tôi | Tôi mở hai thư cổ đông (§1), review Trustpilot (§2), bản ghi họp nhà đầu tư (§3) và blog Explain My Answer; thử khóa tiếng Anh trên app thì thấy cả Explain My Answer và góp ý phát âm, khác với phần AI viết trước đó |
