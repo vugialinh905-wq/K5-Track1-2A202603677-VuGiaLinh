@@ -102,9 +102,13 @@ Lưu ý: riêng phần luyện hội thoại bằng AI thì mỏng, vì nó khô
 
 ## §4 Dự đoán (6–12 tháng tới)
 
-- **Dự đoán:** 
-- **Dựa trên lớp nào ở §3:** 
-- **Lập luận (trỏ về một nước đi ở §1 hoặc một lực ở §2):** 
+- **Dự đoán:** trước 30/11/2027, Duolingo đưa phản hồi sửa lỗi bằng AI (Explain My Answer, hoặc góp ý phát âm sau bài nói) vào khóa học tiếng Anh.
+- **Dựa trên lớp nào ở §3:** đầu tư thêm vào các lớp bền là dữ liệu riêng, cách đánh giá chất lượng và quy trình.
+- **Lập luận (trỏ về một nước đi ở §1 hoặc một lực ở §2):**
+  - Nước đi 02/2026 ở §1 nhắm dạy tốt hơn và tăng luyện nói; công ty nói việc luyện nói đặc biệt quan trọng với người học tiếng Anh ([thư Q4/2025](https://www.sec.gov/Archives/edgar/data/1562088/000162828026012246/q4fy25duolingo12-31x25shar.htm)).
+  - Chi phí AI giảm mạnh nên tính năng AI dễ được mở rộng hơn ([họp 03/11/2026](https://www.fool.com/earnings/call-transcripts/2026/11/04/duolingo-duol-q3-2026-earnings-call-transcript/); phần "dễ mở rộng" sang tiếng Anh là giả định).
+  - Lực đẩy ở §2: người học không có ai kiểm phát âm, ngữ pháp mọi lúc. Danh sách khóa có Explain My Answer miễn phí trong [blog 01/01/2026](https://blog.duolingo.com/explain-my-answer-now-free/) chưa gồm tiếng Anh.
+- **Cách kiểm:** đến hạn, mở khóa tiếng Anh trên app hoặc tìm thông báo chính thức. Dự đoán sai nếu đến 30/11/2027 khóa tiếng Anh chưa có cả hai dạng phản hồi trên.
 
 ## §5 AI log
 
@@ -122,3 +126,4 @@ Lưu ý: riêng phần luyện hội thoại bằng AI thì mỏng, vì nó khô
 | §3: tìm bằng chứng cho 8 lớp và nước đi của hãng model | AI (Claude Code) | AI đã mở các trang nguồn để đối chiếu. Tôi kiểm lại: _(bạn điền)_ |
 | §3: đề xuất nhãn bền hay bù model yếu, đánh giá khả năng chép, chỗ ghép khớp | AI đề xuất, tôi duyệt | Tôi kiểm lại: _(bạn điền)_ |
 | §3: kết luận độ dày và câu "sai nếu" | AI đề xuất câu và ngưỡng 10%; tôi chọn "Dày" | Tôi kiểm lại: _(bạn điền)_ |
+| §4: đề xuất dự đoán và lập luận | AI đề xuất hai phương án; tôi chọn phương án A | AI tìm trên web, chưa thấy thông báo đưa Explain My Answer vào khóa tiếng Anh. Tôi kiểm trên app: _(bạn điền)_ |
