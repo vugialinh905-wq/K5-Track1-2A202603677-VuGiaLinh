@@ -1,9 +1,9 @@
 # Lab Ngày 16 · Teardown sản phẩm AI: lớp bọc mỏng hay dày?
 
-- **Sản phẩm:** _(điền tên)_
+- **Sản phẩm:** Duolingo
 - **Họ tên:** Vũ Gia Linh
 - **Mã học viên:** 2A202603677
-- **Vì sao chọn sản phẩm này:** _(điền)_
+- **Vì sao chọn sản phẩm này:** Duolingo là ứng dụng gần gũi và dùng thử được; AI nằm ngay trong trải nghiệm học (luyện hội thoại, giải thích câu trả lời) ([thông cáo 14/03/2023](https://investors.duolingo.com/news-releases/news-release-details/duolingo-max-shows-future-ai-education)) và công ty công bố nhiều nước đi có mốc thời gian (xem §1), nên dễ kiểm câu hỏi "model mạnh lên thì sản phẩm còn đứng ở đâu".
 
 > Điều gì khẳng định cũng cần có link, hoặc ghi rõ là "giả định".
 
@@ -13,9 +13,9 @@
 
 | Thời điểm | Nước đi | Bối cảnh lúc đó | Vì sao đây là nước đi lớn | Link |
 | --- | --- | --- | --- | --- |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| 03/2023 | Ra gói Duolingo Max dùng GPT-4, gồm Roleplay (luyện hội thoại) và Explain My Answer (giải thích câu trả lời); ban đầu có trên iOS ở Mỹ và một số thị trường ([thông cáo 14/03/2023](https://investors.duolingo.com/news-releases/news-release-details/duolingo-max-shows-future-ai-education)) | OpenAI ra GPT-4 cùng ngày ([TechCrunch 14/03/2023](https://techcrunch.com/2023/03/14/duolingo-launches-new-subscription-tier-with-access-to-ai-tutor-powered-by-gpt-4/)); Duolingo đã hợp tác với OpenAI từ 09/2022 để làm tính năng trên GPT-4 ([thông cáo 14/03/2023](https://investors.duolingo.com/news-releases/news-release-details/duolingo-max-shows-future-ai-education)) | Người trả gói Max được luyện hội thoại và hỏi giải thích câu trả lời ngay trong app, còn công ty có thêm một tầng giá cao hơn Super để thu tiền từ AI ([thông cáo 14/03/2023](https://investors.duolingo.com/news-releases/news-release-details/duolingo-max-shows-future-ai-education)) | [Thông cáo Duolingo](https://investors.duolingo.com/news-releases/news-release-details/duolingo-max-shows-future-ai-education), [TechCrunch](https://techcrunch.com/2023/03/14/duolingo-launches-new-subscription-tier-with-access-to-ai-tutor-powered-by-gpt-4/) |
+| 02/2026 | Đổi chiến lược: ưu tiên tăng người dùng hơn doanh thu, đưa Video Call (hội thoại AI) xuống gói Super, chấp nhận bỏ hơn 50 triệu USD doanh số đặt mua ([thư Q4/2025](https://www.sec.gov/Archives/edgar/data/1562088/000162828026012246/q4fy25duolingo12-31x25shar.htm)); công bố cuối 02/2026 ([Motley Fool 27/02/2026](https://www.fool.com/investing/2026/02/27/why-duolingo-stock-plunged-today/)) | Người dùng hằng ngày tăng chậm lại trong 2025, dự báo 2026 khoảng 20%; công ty cho rằng một phần do tăng quảng cáo và lời mời mua gói ([thư Q4/2025](https://www.sec.gov/Archives/edgar/data/1562088/000162828026012246/q4fy25duolingo12-31x25shar.htm)). Trước đó, 08/2025, Google Translate thêm tính năng luyện ngoại ngữ ([TechCrunch 26/08/2025](https://techcrunch.com/2025/08/26/google-translate-takes-on-duolingo-with-new-language-learning-tools/)) | Công ty đổi ưu tiên từ thu tiền sang tăng người dùng: chịu giảm doanh số ngắn hạn để mở luyện nói với AI cho khoảng 10 lần số người học, hướng tới 100 triệu người dùng hằng ngày vào 2028 ([thư Q4/2025](https://www.sec.gov/Archives/edgar/data/1562088/000162828026012246/q4fy25duolingo12-31x25shar.htm)) | [Thư cổ đông Q4/2025](https://www.sec.gov/Archives/edgar/data/1562088/000162828026012246/q4fy25duolingo12-31x25shar.htm), [Motley Fool (ngày công bố)](https://www.fool.com/investing/2026/02/27/why-duolingo-stock-plunged-today/), [TechCrunch về Google](https://techcrunch.com/2025/08/26/google-translate-takes-on-duolingo-with-new-language-learning-tools/) |
+| 11/2026 | Bỏ gói cao nhất Duolingo Max: ngừng bán mới, chuyển người dùng Max cá nhân sang Super gói gia đình cùng giá ([thư Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm)) | Video Call không giới hạn thuộc gói Super (đang mở dần, dự kiến xong trong 2026); chi phí AI trên mỗi đơn vị đang giảm; quý 3/2026 người dùng hằng ngày đạt 64,9 triệu, tăng 29% ([thư Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm)), công bố 03/11/2026 ([thông cáo 03/11/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26xpres.htm)) | Tính năng AI từng giúp bán gói đắt nhất nay nằm trong Super, nên công ty bỏ hẳn một tầng giá; giả định: hội thoại với AI đang thành tính năng phổ thông, khó tự nó giữ được giá cao | [Thư cổ đông Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm), [Thông cáo Q3/2026](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26xpres.htm) |
 
 ## §2 JTBD và bốn lực
 
@@ -83,5 +83,9 @@ Chỉ làm với các lớp bền.
 
 | Việc | AI hay bạn? | Kiểm lại thế nào |
 | --- | --- | --- |
-| Soạn khung tiêu đề của memo.md và README từ đề bài | AI (Claude Code) |  |
-|  |  |  |
+| Soạn khung tiêu đề của memo.md và README từ đề bài, tạo repo và đẩy file | AI (Claude Code) |  |
+| Gợi ý sản phẩm để chọn | AI gợi ý, tôi chọn Duolingo |  |
+| §1: tìm nguồn, tóm tắt nước đi và bối cảnh | AI (Claude Code) | AI đã mở các link gốc để đối chiếu. Tôi kiểm lại: _(bạn điền)_ |
+| §1: chọn 3 trong 5 nước đi | Tôi |  |
+| Gắn trích nguồn vào phần đầu và §1 | AI (Claude Code) | AI đối chiếu với các trang đã mở. Tôi kiểm lại: _(bạn điền)_ |
+| §1: viết cột "Vì sao đây là nước đi lớn" và lý do chọn sản phẩm | AI (Claude Code) viết | Tôi kiểm lại: _(bạn điền)_ |
